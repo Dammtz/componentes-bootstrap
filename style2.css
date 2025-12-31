@@ -1,0 +1,19 @@
+/* Unidades de medida
+
+Unidades absolutas: 
+Son medidas fijas que no cambian. No son relativas a nada mas. 
+
+Pixeles px - medida absoluta. 
+Se utiliza para bordes y sombras.
+
+Unidades relativas: 
+Son medidas flexibles, no tienen tamaño fijo, 
+su tamaño depende de ciertas caracteristicas. 
+
+Porcentaje: % (Depende padre)
+Ocupar el ancho del contenedor padre, Se utiliza en anchos. 
+Rem - rem: Unidad relativa a la fuente. Ejemplos donde se utiliza: font-size, margin, padding. 
+Em - em: Unidad relativa de fuente. El tamaño de elemento padre.
+vh/vw: Basado en tamaño de ventana. 
+
+*/

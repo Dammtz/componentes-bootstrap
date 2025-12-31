@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <link rel="stylesheet" href="form.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Kedebideri:wght@400;500;600;700;800;900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Quicksand:wght@300..700&display=swap"
+        rel="stylesheet">
+    <title>Document</title>
+</head>
+
+<body>
+    <header>
+        <!-- <img src="" alt=""> Logo -->
+        <nav>
+            <ul class="lista-desordenada-principal">
+                <li>Capitulos iconicos</li>
+                <li>Multiverso</li>
+                <ol class="listas-ordenadas">
+                    <li>Emo</li>
+                    <li>Moda</li>
+                </ol>
+                <li>Datos random</li>
+                <li>Pedir un milagro</li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h1> Para recibir colaboraciones o patrocinios, llena este formulario</h1>
+            <form accion="https://formsubmit.co/damara.sulim.mtz@gmail.com" method="post">
+                <!-- Accion es a donde se envia el formulario, method es el metodo de envio -->
+                <fieldset> <!-- Agrupa elementos relacionados en un formulario -->
+                    <legend> Info basica </legend>
+                    <label for="nombre">
+                        Nombre: <input type="text" placeholder="Blanca" required name="text">
+                    </label> 
+                    <label for="apellidos">
+                        Apellidos: <input type="text" placeholder="Fernandez" name="text">
+                    </label> 
+                    <label for="correo">
+                        Correo electronico: <input id="correo" type="email" placeholder="ejemplo@hotmail.com" required
+                            name="email">
+                    </label> 
+                    <label for="telefono">
+                        Telefono: <input id="telefono" placeholder="(52) 5615066690" type="tel" name="tel">
+                    </label>
+                </fieldset>
+
+                <fieldset>
+                    <legend> Datos de colaboracion </legend>
+                    <span> ⚠️Si deseas colaborar, tienes que probar que eres un verdadero fan de la rosa de Guadalupe.⚠️
+                    </span> 
+                    <label for="capitulo">
+                        Numero de capitulo favorito: <input id="capitulo" type="number" min="1" max="2279" name="number">
+                    </label>
+                    <label>
+                        Fecha de colaboracion: <input type=" date" id="fecha" name="fechas">
+                    </label> 
+                    <span> Lugar de colaboracion</span> 
+                    <label for="casino">
+                        <input id="casino" type="radio" name="lugar-de-colaboracion"> Casino "La imperial"
+                    </label>
+                    <label for="parque">
+                        <input id="parque" type="radio" name="lugar-de-colaboracion"> parque "La mexicana"
+                    </label>
+                    <label for="zocalo">
+                        <input id="zocalo" type="radio" name="lugar-de-colaboracion"> Zocalo
+                    </label>
+                </fieldset>
+
+                <label for="verificacion">
+                    <input id="verificacion" type="checkbox" required name=""> Acepto terminos y condiciones
+                </label>
+                <br>
+                <!--Boton input tipo sumbmit-->
+                <!--<input type="submit"> -->
+                <button> Enviar 🌹</button>
+            </form>
+        </section>
+
+    </main>
+
+</body>
+
+</html>

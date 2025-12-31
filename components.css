@@ -1,0 +1,17 @@
+.barra{
+    background-color: pink;
+}
+
+.boton-personalizado{
+    background-color: rgb(226, 43, 43);
+    border-radius: 50px;
+    border: violet;
+    color: black;
+}
+
+.tarjeta-productos{
+    background-color: blueviolet;
+    color: antiquewhite;
+    border: 2px solid white;
+    padding: 40px;
+}
